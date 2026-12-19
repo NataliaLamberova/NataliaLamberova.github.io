@@ -31,6 +31,8 @@ This page presents current working papers and research in progress, organized ar
 
 ### When Politically Congruent Opinions Pass for Facts: Self-Worth and Motivated Classification in Media Environments
 
+**Revise and resubmit, *Political Behavior* (December 2026).**
+
 *With Alexei Zakharov, Sydney Brown, and Minh Dao.* Why do people sometimes grant factual authority to claims that support their political side? A preregistered survey experiment tests whether strengthening self-worth changes how respondents classify politically congruent facts and opinions. The project moves the study of motivated reasoning to an earlier decision: which claims people permit to count as evidence.
 
 [SSRN working paper (PDF)](/files/Lamberova_Zakharov_Brown_Dao_Opinions_Pass_for_Facts.pdf)
